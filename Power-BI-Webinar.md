@@ -4,6 +4,8 @@ Watch the 60-minute webinar: http://bit.ly/pbiairanalysis
 
 Watch the 4-minute YouTube video: https://youtu.be/4Yap9-vL0pg
 
+Here's the analysis explained: http://www.designmind.com/business-intelligence/data-visualization-with-power-bi-and-r-visuals/
+
 R script tutorial covered in the video: 
 
 R script of the Map R-Visual:

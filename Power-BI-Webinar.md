@@ -1,0 +1,11 @@
+On 9/28/2016, Microsoft hosted a webinar where I got to show off DesignMind's work on a Power BI solution for the airline industry. At DesignMind, we had done work for a private airline in the past, and we wanted to show what could be done with Power BI in terms of analytics and reporting that could help the transportation industry visualize their data more effectively.
+
+Watch the 60-minute webinar: http://bit.ly/pbiairanalysis
+
+Watch the 4-minute YouTube video: https://youtu.be/4Yap9-vL0pg
+
+R script tutorial covered in the video: 
+
+R script of the Map R-Visual:
+
+R script of the custom legend: 

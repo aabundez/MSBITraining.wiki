@@ -12,4 +12,4 @@ R scripts:
 * [Power BI Map R-Visual.r](https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Map%20R-Visual.r)
 * [Power BI Gradient Legend.r](https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Gradient%20Legend.r)
 
-The [Power BI workbook](https://1drv.ms/u/s!AnHpGFsq7HsIgbBsfEe5q29bfmBpvg﻿) is also available from OneDrive: https://1drv.ms/u/s!AnHpGFsq7HsIgbBsfEe5q29bfmBpvg
+The Power BI workbook is also available on OneDrive: https://1drv.ms/u/s!AnHpGFsq7HsIgbBsfEe5q29bfmBpvg

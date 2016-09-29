@@ -8,5 +8,5 @@ Here's the analysis explained: http://www.designmind.com/business-intelligence/d
 
 R scripts: 
 * [maps tutorial.r](https://github.com/aabundez/MSBITraining/blob/master/R/maps%20tutorial.r)
-* https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Map%20R-Visual.r
-* https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Gradient%20Legend.r
+* [Power BI Map R-Visual.r](https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Map%20R-Visual.r)
+* [Power BI Gradient Legend.r](https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Gradient%20Legend.r)

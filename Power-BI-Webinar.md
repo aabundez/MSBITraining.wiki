@@ -6,8 +6,7 @@ Watch the 4-minute YouTube video: https://youtu.be/4Yap9-vL0pg
 
 Here's the analysis explained: http://www.designmind.com/business-intelligence/data-visualization-with-power-bi-and-r-visuals/
 
-R script tutorial covered in the video: 
-
-R script of the Map R-Visual:
-
-R script of the custom legend: 
+R scripts: 
+* https://github.com/aabundez/MSBITraining/blob/master/R/maps%20tutorial.r
+* https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Map%20R-Visual.r
+* https://github.com/aabundez/MSBITraining/blob/master/R/Power%20BI%20Gradient%20Legend.r
